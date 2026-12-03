@@ -1,0 +1,39 @@
+{
+  "input_file": "data/raw_rollouts.jsonl",
+  "models": {
+    "qwen2.5:1.5b": 40
+  },
+  "difficulties": {
+    "lite": 40
+  },
+  "total_tasks": 10,
+  "total_rollouts": 40,
+  "total_llm_turns": 113,
+  "avg_rollouts_per_task": 4.0,
+  "v2_pass_rollouts": 9,
+  "v2_fail_rollouts": 31,
+  "v2_pass_rate": 0.225,
+  "turn1_pass_rollouts": 3,
+  "repair_turn_pass_rollouts": 6,
+  "v1_pass_rollouts": 9,
+  "v1_false_passes_final_turn": 0,
+  "v1_false_passes_across_all_turns": 1,
+  "sft_kept_after_dedupe": 7,
+  "duplicate_passes_removed": 2,
+  "tasks_with_at_least_one_pass": 5,
+  "tasks_mixed_pass_and_fail": 5,
+  "tasks_all_pass": 0,
+  "tasks_all_fail": 5,
+  "dpo_pairs_generated": 5,
+  "rejected_samples_saved": 31,
+  "avg_latency_s": 22.34,
+  "error_code_breakdown": {
+    "CAPACITY_EXCEEDED": 23,
+    "PROJECTOR_REQUIRED": 12,
+    "BLOCKED_SLOT": 9,
+    "PRECEDENCE_VIOLATED": 5,
+    "BUDGET_EXCEEDED": 2,
+    "INVALID_ROOM": 1,
+    "INVALID_JSON": 1
+  }
+}
